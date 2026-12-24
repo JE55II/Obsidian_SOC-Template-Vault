@@ -14,7 +14,7 @@ No coding needed to use it. Every template is plain text, with its settings at t
 - **Customer matching**: `Acme Corp`, `acme_corp` and `ACME-corp` resolve to the same customer, with suggestions for near matches.
 - **Dashboard**: vault graph plus SOC and on-call heatmaps that count tickets by the ID prefix you set in the templates.
 - **3 Bases**: SOC tickets, on-call tickets, meetings (File name, Date, Type, Month, Client, Provider, Tags).
-- **21 community plugins pre-installed and configured**; nothing to download from the plugin store.
+- **17 community plugins pre-installed and configured**; nothing to download from the plugin store.
 
 ## See it in action
 

@@ -3,12 +3,9 @@
   "better-export-pdf",
   "calendar",
   "dataview",
-  "editing-toolbar",
   "emoji-shortcodes",
   "obsidian-file-color",
   "garble-text",
-  "obsidian-hider",
-  "image-converter",
   "obsidian-mind-map",
   "multi-column-markdown",
   "nldates-obsidian",
@@ -18,6 +15,5 @@
   "task-time-tracker",
   "obsidian-tasks-plugin",
   "templater-obsidian",
-  "text-extractor",
   "widgets"
 ]

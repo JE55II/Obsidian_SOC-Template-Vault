@@ -193,7 +193,7 @@ Each Base lists the notes of the category its title names, and shows the same co
 
 ## Searching, tasks and other notes
 
-- **Search:** `Ctrl/Cmd + Shift + F` for standard search. **Omnisearch** (command palette → *Omnisearch: Vault search*) is smarter and also reads text inside images and PDFs.
+- **Search:** `Ctrl/Cmd + Shift + F` for standard search. **Omnisearch** (command palette → *Omnisearch: Vault search*) is smarter (fuzzy matching, ranked results).
 - **Tasks:** any `- [ ]` line is a task. Add `[due:: 2026-11-05]` for a due date; the **Tasks** plugin can list tasks across the vault in a code block.
 - **Dates in text:** type `@today` or `@tomorrow` to insert a date link (Natural Language Dates).
 - **Columns, nicer tables, emoji:** `:smile:` gives 😄; Multi-Column Markdown and Sheets help with layout. See the plugin list in [How it works](How-it-works.md#plugins).

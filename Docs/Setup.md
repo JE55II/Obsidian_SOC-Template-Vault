@@ -160,7 +160,7 @@ Three small CSS snippets are enabled (**Settings → Appearance → CSS snippets
 | **Template** | A note that Templater turns into a finished note by asking questions and filling in the answers. |
 | **Templater** | The plugin that runs the templates. |
 | **Core plugin** | A feature built into Obsidian (daily notes, search, Bases…). |
-| **Community plugin** | A plugin installed from outside Obsidian itself. All 21 used here are already in the vault. |
+| **Community plugin** | A plugin installed from outside Obsidian itself. All 17 used here are already in the vault. |
 | **Base** | An Obsidian database view: a table built from note properties. |
 | **Task Time Tracker** | The plugin that times tasks. Time is grouped into *projects* (here: `SOC-Tickets`, `Meetings`), each tied to a customer. |
 | **On-call** | Night or weekend duty. Notes for it are filed under `🔎⏰On-Call`. |

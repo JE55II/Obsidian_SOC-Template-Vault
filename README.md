@@ -21,7 +21,7 @@ No coding needed to use it. If you want to adapt it, every template is plain tex
 - **A dashboard** with a vault graph and two heatmaps (SOC tickets, on-call tickets).
 - **3 Bases** (database-style tables): SOC tickets, on-call tickets, meetings.
 - **Daily notes**, a task roadmap note and a list of common SOC web tools.
-- **21 community plugins already installed and configured**. Nothing to download from the plugin store.
+- **17 community plugins already installed and configured**. Nothing to download from the plugin store.
 
 ---
 
@@ -55,7 +55,7 @@ That is all you need to start. Everything else is optional.
 | Stop the timer | Tick the checkbox on the `⏱️` line at the top of the note |
 | See my activity | Click the **dashboard icon** in the left bar |
 | List all tickets or meetings | Open a file in the `Bases/` folder |
-| Search notes | **`Ctrl/Cmd + Shift + F`**. For a smarter search that also reads images and PDFs, run the command *Omnisearch: Vault search* (`Ctrl/Cmd + P`) |
+| Search notes | **`Ctrl/Cmd + Shift + F`**. For a smarter search, run the command *Omnisearch: Vault search* (`Ctrl/Cmd + P`) |
 
 > `Ctrl/Cmd + S` normally means *Save*. Obsidian saves automatically, so this vault reuses the shortcut for "new note from template". You can change it in **Settings → Hotkeys**.
 

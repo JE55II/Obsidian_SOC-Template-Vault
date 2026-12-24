@@ -189,10 +189,9 @@ Everything is already in `.obsidian/plugins/` and enabled via `.obsidian/communi
 | **Tasks** | Task queries, due dates (Dataview-style `[due:: …]`). |
 | **Calendar** | Calendar panel for daily notes. |
 | **Natural Language Dates** | `@today`, `@tomorrow`… |
-| **Omnisearch**, **Text Extractor** | Full-text search including images and PDFs (OCR). |
-| **Multi-Column Markdown**, **Sheets**, **Editing Toolbar**, **Emoji Shortcodes** | Writing and layout helpers. |
-| **File Color**, **Hider**, **Style Settings** | Appearance. |
-| **Image Converter** | Resize, compress, convert pasted images. |
+| **Omnisearch** | Ranked full-text search of notes. |
+| **Multi-Column Markdown**, **Sheets**, **Emoji Shortcodes** | Writing and layout helpers. |
+| **File Color**, **Style Settings** | Appearance. |
 | **Mind Map**, **Widgets** | Extra views and note widgets. |
 | **Better Export PDF** | Cleaner PDF export. |
 | **Garble Text** | Blur note text on screen before screenshots. |

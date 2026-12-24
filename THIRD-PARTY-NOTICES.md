@@ -14,12 +14,9 @@ Each folder holds the plugin as released by its author (`main.js`, `manifest.jso
 | Better Export PDF | 2.0.3 | MIT | © 2023 l1xnan | [l1xnan/obsidian-better-export-pdf](https://github.com/l1xnan/obsidian-better-export-pdf) |
 | Calendar | 1.5.10 | MIT | © 2021 Liam Cain | [liamcain/obsidian-calendar-plugin](https://github.com/liamcain/obsidian-calendar-plugin) |
 | Dataview | 0.5.68 | MIT | © 2021 Michael Brenan | [blacksmithgu/obsidian-dataview](https://github.com/blacksmithgu/obsidian-dataview) |
-| Editing Toolbar | 4.1.11 | MPL-2.0 | Cuman | [pkm-er/obsidian-editing-toolbar](https://github.com/pkm-er/obsidian-editing-toolbar) |
 | Emoji Shortcodes | 2.2.0 | MIT | © 2021 Phillip | [phibr0/obsidian-emoji-shortcodes](https://github.com/phibr0/obsidian-emoji-shortcodes) |
 | File Color | 1.1.0 | MIT | © 2022 Emil Custic | [ecustic/obsidian-file-color](https://github.com/ecustic/obsidian-file-color) |
 | Garble Text | 1.2.0 | MIT | © 2021 kurakart | [kurakart/garble-text](https://github.com/kurakart/garble-text) |
-| Hider | 1.7.1 | MIT | © 2020-2024 Steph Ango (@kepano) | [kepano/obsidian-hider](https://github.com/kepano/obsidian-hider) |
-| Image Converter | 1.4.6 | MIT | © 2023 xRyul | [xryul/obsidian-image-converter](https://github.com/xryul/obsidian-image-converter) |
 | Mind Map | 1.1.0 | MIT | © 2020 James Lynch | [lynchjames/obsidian-mind-map](https://github.com/lynchjames/obsidian-mind-map) |
 | Multi-Column Markdown | 0.9.1 | GPL-3.0 | Cameron Robinson | [ckrobinson/multi-column-markdown](https://github.com/ckrobinson/multi-column-markdown) |
 | Natural Language Dates | 0.6.4 | MIT | © 2021 Argentina Ortega Sáinz | [obsidian-community/nldates](https://github.com/obsidian-community/nldates) |
@@ -29,16 +26,15 @@ Each folder holds the plugin as released by its author (`main.js`, `manifest.jso
 | Task Time Tracker | 0.0.34 | MIT | © 2026 Mythanar | [mythanar/obsidian-task-time-tracker](https://github.com/mythanar/obsidian-task-time-tracker) |
 | Tasks | 8.6.0 | MIT | © 2021 Clare Macrae, Ilyas Landikov and Martin Schenck | [obsidian-tasks-group/obsidian-tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) |
 | Templater | 2.26.0 | AGPL-3.0 | SilentVoid | [silentvoid13/Templater](https://github.com/silentvoid13/Templater) |
-| Text Extractor | 0.7.0 | GPL-3.0 | Simon Cambier | [scambier/obsidian-text-extractor](https://github.com/scambier/obsidian-text-extractor) |
 | Widgets | 0.0.11 | GPL-3.0 | Rafael Veiga | [rafaelveiga/obsidian-widgets](https://github.com/rafaelveiga/obsidian-widgets) |
 
 ### Aurora Dashboard (SOC)
 
 `aurora-dashboard-soc` is a modified build of [stef4678/aurora-dashboard](https://github.com/stef4678/aurora-dashboard) (© 2026 Kerekes Stefan, MIT licence). The modifications (Graph widget, ticket heatmaps, removal of author-specific sources, new plugin id) are released with the fork under **GPL-3.0**. The upstream MIT notice is kept in the fork's `LICENSE-MIT`. Complete corresponding source: <https://github.com/JE55II/custom_aurora-dashboard>.
 
-### Source code for GPL, AGPL and MPL components
+### Source code for GPL and AGPL components
 
-For the GPL-3.0 (Aurora Dashboard (SOC), Multi-Column Markdown, Style Settings, Omnisearch, Text Extractor, Widgets), AGPL-3.0 (Templater) and MPL-2.0 (Editing Toolbar) plugins, the corresponding source code is available at the repository linked in the table. The build files in this vault are the authors' released builds, except Aurora Dashboard (SOC), whose source is linked above.
+For the GPL-3.0 (Aurora Dashboard (SOC), Multi-Column Markdown, Style Settings, Omnisearch, Widgets) and AGPL-3.0 (Templater) plugins, the corresponding source code is available at the repository linked in the table. The build files in this vault are the authors' released builds, except Aurora Dashboard (SOC), whose source is linked above.
 
 ## CSS snippets (`.obsidian/snippets/`)
 
