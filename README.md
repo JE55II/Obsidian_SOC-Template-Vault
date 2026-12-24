@@ -10,6 +10,7 @@ No coding needed to use it. If you want to adapt it, every template is plain tex
 | Learn the daily routine (tickets, on-call, meetings, dashboard) | [Docs/Using-the-vault.md](Docs/Using-the-vault.md) |
 | Understand or change how it works | [Docs/How-it-works.md](Docs/How-it-works.md) |
 | Fix a problem | [Docs/Troubleshooting.md](Docs/Troubleshooting.md) |
+| Use it in a team (what is shared, who approves changes, checking a workstation) | [Docs/Shared-use.md](Docs/Shared-use.md) |
 
 ---
 
