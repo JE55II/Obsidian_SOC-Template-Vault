@@ -5,6 +5,6 @@
   "openBehavior": "",
   "newFileLocation": "current",
   "attachmentFolderPath": "./📷 pictures",
-  "alwaysUpdateLinks": true,
+  "alwaysUpdateLinks": false,
   "showUnsupportedFiles": true
 }
